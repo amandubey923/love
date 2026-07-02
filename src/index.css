@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  font-family:Inter,sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#FFD6E7,#FFE8F3,#F7D6FF);
+}
+
+button{
+  cursor:pointer;
+}
+
+img{
+  user-select:none;
+  -webkit-user-drag:none;
+}
+
+::-webkit-scrollbar{
+  display:none;
+}
